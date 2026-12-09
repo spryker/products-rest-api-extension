@@ -16,12 +16,6 @@ interface AbstractProductsResourceExpanderPluginInterface
      *  - Expands abstract-products resource with additional data.
      *
      * @api
-     *
-     * @param \Generated\Shared\Transfer\AbstractProductsRestAttributesTransfer $abstractProductsRestAttributesTransfer
-     * @param int $idProductAbstract
-     * @param string $localeName
-     *
-     * @return \Generated\Shared\Transfer\AbstractProductsRestAttributesTransfer
      */
     public function expand(
         AbstractProductsRestAttributesTransfer $abstractProductsRestAttributesTransfer,
